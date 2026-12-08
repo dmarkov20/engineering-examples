@@ -1,0 +1,18 @@
+UTC 2026-12-07T11:26:21Z
+Command: ./examples.sh benchmark full scalability 1,2,4,8
+Darwin 25.6.0 arm64
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+machdep.cpu.brand_string: Apple M5
+hw.logicalcpu: 10
+hw.perflevel0.logicalcpu: 4
+hw.perflevel1.logicalcpu: 6
+Now drawing from 'Battery Power'
+ lowpowermode         0
+openjdk version "26" 2026-03-17
+OpenJDK Runtime Environment (build 26+35-2893)
+OpenJDK 64-Bit Server VM (build 26+35-2893, mixed mode, sharing)
+    java.vendor = Oracle Corporation
+JMH 1.37, threads 1 2 4 8, options .*\.(counter|sharedRandom64|threadLocal64|split64)$ -bm thrpt -f 3 -wi 5 -w 1s -i 5 -r 1s
+Fork options: -Xms256m -Xmx256m; profiler: gc; time unit: us

@@ -28,3 +28,7 @@ CMakeCache.txt
 *.so
 *.dylib
 *.exe
+
+/java/unique-id/.maintenance/
+/java/unique-id/docs/article-draft.md
+/java/unique-id/docs/.*.sw?

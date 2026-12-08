@@ -1,0 +1,57 @@
+== timestamp ==
+wall clock (ms): 10000 generated, 2 distinct
+elapsed clock (ns): 10000 generated, 8258 distinct
+fixed tick: 10000 generated, 1 distinct
+== thread ==
+virtual=false live=1796418857864-26 fixed=1000-26 again=1000-26
+virtual=true live=1796418857866-28 fixed=1000-28 again=1000-28
+== counter ==
+shared counter: 1, 2
+independent counters: 1, 1
+signed boundary: 9223372036854775807, -9223372036854775808
+== composite ==
+1796418857910-e35627506d46cb38
+1796418857910-5060-e35627506d46cb38
+1796418857910-5060-3-e35627506d46cb38
+1796418857910-5060-3-1
+== random ==
+Random             ba419d35 0dfe8af6aee7bbe1 0c45c0284f083ce4f12bbb4b46ee9d83
+ThreadLocalRandom  a9cbbebc b668af8966d9a8de 5142c80e939ebd2fa5ae3e5cbbc5e967
+SplittableRandom   e2b7b44e 28efe333b266f103 47526757130f9f52581ce1ff0e4ae394
+SecureRandom       15ee548a 271b4fa4dbdb75ff 7f16501fdb9d1df29e5b0d142b5d3e0c
+L64X128MixRandom   3ef44bb8 b2453511ab5cfb93 4771cac9a27567433909b45ae034c084
+== probability ==
+bits,1000,10000,100000,1000000,1000000000
+16,0.999510,1.00000,1.00000,1.00000,1.00000
+32,0.000116292,0.0115729,0.687809,1.00000,1.00000
+64,2.70779e-14,2.71023e-12,2.71048e-10,2.71050e-08,0.0267410
+74,2.64433e-17,2.64671e-15,2.64695e-13,2.64698e-11,2.64694e-05
+80,4.13177e-19,4.13549e-17,4.13586e-15,4.13590e-13,4.13590e-07
+122,9.39455e-32,9.40301e-30,9.40386e-28,9.40395e-26,9.40395e-20
+128,1.46790e-33,1.46922e-31,1.46935e-29,1.46937e-27,1.46937e-21
+16 bits, seed 42: Sample[draws=1000, distinct=993, pairs=7], repeats=7, expected pairs=7.6218
+== hash ==
+1000-15-1-2a hashCode=-1104913370 MD5=263c68b7bd4f08c95a15e7ccc534c17c SHA-256=68fb43663c4706e801d7f023365f73bba295a4691c845fae85f5e423028fb6a0
+Aa=2112 BB=2112
+Collision[first=1000-15-1-11, second=1000-15-1-12, prefix=fb]
+== snowflake ==
+387350928728027136 -> Fields[epochMillis=1796418858041, node=7, sequence=0]
+== uuid ==
+072c08ea-b07e-4b57-b36d-5a4b40a93294 v4 variant=2 bytes=072c08eab07e4b57b36d5a4b40a93294
+5df41881-3aed-3515-88a7-2f4a814cf09e v3 variant=2 bytes=5df418813aed351588a72f4a814cf09e
+== uuid7 ==
+01a242e8-6d48-7fd1-ae1c-acca14b22639 epochMillis=1796418858312
+01a242e8-6d48-7b54-8bf9-bea855743eb8 epochMillis=1796418858312
+01a242e8-6d47-76a9-9eb3-35bc129b5568 epochMillis=1796418858311
+== libraries ==
+JUG UUIDv7 01a242e8-706d-7e0a-b450-047714b967d0
+ULID 01M91EGW3EZAK4DP3YXNFZDZTJ
+Monotonic ULID 01M91EGW3EMDAH3KJ19M1CB76F
+TSID 0SE90C8DR0ZG4 unsigned=916799604886896132
+== processes ==
+counter parallel: Result[generated=200, distinct=100]
+fixed-time parallel: Result[generated=200, distinct=1]
+fixed-thread parallel: Result[generated=200, distinct=1]
+same-node parallel: Result[generated=200, distinct=100]
+distinct-nodes parallel: Result[generated=200, distinct=200]
+counter restart: Result[generated=200, distinct=100]
