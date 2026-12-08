@@ -19,7 +19,7 @@ may include C/C++, concurrency, runtime internals, performance, and diagnostics.
   Compress. The examples follow an executable script and a private config
   file from their source permissions through the archive to the unpacked files.
   [README](java/archives/README.md) · [Article](https://dmarkov20.github.io/posts/working-with-zip-and-tar-gz-archives-in-java/)
-- [Unique identifier generation in Java](java/unique-id/) compares clocks,
+- [Unique identifier generation in Java](https://dmarkov20.github.io/posts/how-unique-is-a-unique-id/) compares clocks,
   counters, random IDs, Snowflake, UUIDs, ULIDs and TSIDs with reproducible
   collision experiments, a multi-JVM harness and JMH measurements. The article is forthcoming.
   [README](java/unique-id/README.md)

@@ -119,4 +119,6 @@ python3 docs/render-results.py
 
 ## Related article
 
-*How Unique Is a Unique ID? Exploring Identifier Generation in Java* is forthcoming on [Engineering Notes](https://dmarkov20.github.io/). The [recorded results](results/), [technical diagrams](docs/assets/) and [validation report](results/validation.md) accompany the investigation.
+[How Unique Is a Unique ID? Exploring Identifier Generation in Java](https://dmarkov20.github.io/posts/how-unique-is-a-unique-id/)
+
+The [recorded results](results/), [technical diagrams](docs/assets/) and [validation report](results/validation.md) accompany the investigation.
