@@ -1,0 +1,47 @@
+$ ./examples.sh run composite-experiment
+Distinct IDs among N calls (a count below N indicates a repeat)
+Scenario                         N time+R   +PID+R +PID+TID+R +PID+TID+C
+Identical fields                 2      1        1          1          1
+Different PID                    2      1        2          2          2
+Different thread                 2      1        1          2          2
+Different random                 2      2        2          2          1
+Different time                   2      2        2          2          2
+Clock rollback                   3      2        2          2          3
+Restart (simulated PID reuse)    2      1        1          1          1
+Two hosts (simulated)            2      1        1          1          1
+One shared counter               2      1        1          1          2
+Two independent counters         2      1        1          1          1
+
+$ ./examples.sh run composite lengths
+time-random: 28..30 characters in 1000 calls
+process-random: 34..36 characters in 1000 calls
+full-random: 35..38 characters in 1000 calls
+full-counter: 23..26 characters in 1000 calls
+
+$ ./examples.sh run processes
+counter parallel: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18712, threadId=3], Identity[pid=18713, threadId=3]]
+fixed-time parallel: Result[generated=200, distinct=1] repeated=199 children=[Identity[pid=18714, threadId=3], Identity[pid=18715, threadId=3]]
+fixed-thread parallel: Result[generated=200, distinct=1] repeated=199 children=[Identity[pid=18716, threadId=3], Identity[pid=18717, threadId=3]]
+same-node parallel: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18718, threadId=3], Identity[pid=18719, threadId=3]]
+distinct-nodes parallel: Result[generated=200, distinct=200] repeated=0 children=[Identity[pid=18720, threadId=3], Identity[pid=18721, threadId=3]]
+composite-random parallel: Result[generated=200, distinct=200] repeated=0 children=[Identity[pid=18722, threadId=3], Identity[pid=18723, threadId=3]]
+composite-counter parallel: Result[generated=200, distinct=200] repeated=0 children=[Identity[pid=18724, threadId=3], Identity[pid=18725, threadId=3]]
+composite-seeded-time parallel: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18726, threadId=3], Identity[pid=18727, threadId=3]]
+composite-seeded-process parallel: Result[generated=200, distinct=200] repeated=0 children=[Identity[pid=18728, threadId=3], Identity[pid=18729, threadId=3]]
+composite-seeded-full parallel: Result[generated=200, distinct=200] repeated=0 children=[Identity[pid=18730, threadId=3], Identity[pid=18731, threadId=3]]
+composite-overlap parallel: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18732, threadId=3], Identity[pid=18733, threadId=3]] encoded PID=1234 and thread=21 (simulated)
+counter restart: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18734, threadId=3], Identity[pid=18735, threadId=3]]
+composite-seeded-time restart: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18736, threadId=3], Identity[pid=18737, threadId=3]]
+composite-overlap restart: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18738, threadId=3], Identity[pid=18739, threadId=3]] encoded PID=1234 and thread=21 (simulated)
+same-node restart: Result[generated=200, distinct=100] repeated=100 children=[Identity[pid=18740, threadId=3], Identity[pid=18741, threadId=3]]
+
+$ ./examples.sh run probability
+bits,1000,10000,100000,1000000,1000000000
+16,0.999510,1.00000,1.00000,1.00000,1.00000
+32,0.000116292,0.0115729,0.687809,1.00000,1.00000
+64,2.70779e-14,2.71023e-12,2.71048e-10,2.71050e-08,0.0267410
+74,2.64433e-17,2.64671e-15,2.64695e-13,2.64698e-11,2.64694e-05
+80,4.13177e-19,4.13549e-17,4.13586e-15,4.13590e-13,4.13590e-07
+122,9.39455e-32,9.40301e-30,9.40386e-28,9.40395e-26,9.40395e-20
+128,1.46790e-33,1.46922e-31,1.46935e-29,1.46937e-27,1.46937e-21
+16 bits, seed 42: Sample[draws=1000, distinct=993, pairs=7], repeats=7, expected pairs=7.6218

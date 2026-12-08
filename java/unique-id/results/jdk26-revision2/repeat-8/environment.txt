@@ -1,0 +1,17 @@
+Mon Dec  7 17:02:30 UTC 2026
+Darwin 25.6.0 arm64
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+machdep.cpu.brand_string: Apple M5
+hw.logicalcpu: 10
+hw.perflevel0.logicalcpu: 4
+hw.perflevel1.logicalcpu: 6
+Now drawing from 'Battery Power'
+ lowpowermode         0
+openjdk version "26" 2026-03-17
+OpenJDK Runtime Environment (build 26+35-2893)
+OpenJDK 64-Bit Server VM (build 26+35-2893, mixed mode, sharing)
+    java.vendor = Oracle Corporation
+JMH 1.37, 8 workers, 4 forks, 5 x 1s warm-up, 6 x 2s measurement, throughput, GC profiler, -Xms256m -Xmx256m
+Command from java/unique-id: java -jar benchmarks/target/benchmarks.jar '.*\.(timeRandomText|processRandomText|fullRandomText)$' -bm thrpt -t 8 -tu us -f 4 -wi 5 -w 1s -i 6 -r 2s -prof gc -foe true -jvmArgs '-Xms256m -Xmx256m' -rf csv -rff results/jdk26-revision2/repeat-8/t8.csv
